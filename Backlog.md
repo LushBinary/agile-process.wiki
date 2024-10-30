@@ -1,0 +1,1 @@
+Backlog is list of tasks which are not yet added to the future sprint plans.
