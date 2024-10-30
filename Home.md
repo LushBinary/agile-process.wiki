@@ -2,8 +2,7 @@ Welcome to the agile-process wiki!
 
 Modules
 * Backlog
-* Sprint Planning
-* Sprint Kickoff
+* Sprint Planning & Kickoff
 * Daily Scrum
 * Sprint Review
 * Sprint Retrospective
