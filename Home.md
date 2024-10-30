@@ -7,3 +7,4 @@ Modules
 * Daily Scrum
 * Sprint Review
 * Sprint Retrospective
+* Leadership Call
